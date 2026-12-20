@@ -11,6 +11,17 @@ A Mobile wildlife-awareness app that helps people explore with more context abou
 - **Website:** [dontgeteatenbyabear.com](https://dontgeteatenbyabear.com)
 - **Source code:** Private — not shared in this portfolio
 
+## 🪐 Space for Kids: Explore & Play
+
+How do you explain a crater to a child who can’t read yet? In this iPhone and iPad app, a young astronaut follows a piece of rock through space, shows how it leaves a crater on Mercury, and compares what happens when a small rock meets Earth’s atmosphere.
+
+Children can explore the solar system at their own pace or follow a narrated tour in English, French, or Dutch. Four games let them match planets, compare sizes, put planets in order, and try a picture quiz.
+
+- **Audience** · Ages 5–8
+- **Status** · In development for iPhone and iPad
+- **Built with** · Swift, SwiftUI, and AVFoundation
+- **Source code** · Private
+
 ## 🧠 Agent Skills
 
 Reusable AI agent skills for product management and strategy.
